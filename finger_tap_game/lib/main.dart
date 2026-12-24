@@ -14,6 +14,16 @@ class MainPage extends StatelessWidget {
             color: Colors.blue,
             height: MediaQuery.of(context).size.height / 2,
             width: double.infinity,
+            decoration: BoxDecoration(
+              boxShadow: [
+                BoxShadow(
+                  spreadRadius: 2,
+                  blurRadius: 5,
+                  offset: Offset(0, 5),
+                  color: Colors.black26,
+                ),
+              ],
+            ),
             child: Center(
               child: MaterialButton(
                 color: Colors.white,
@@ -35,6 +45,16 @@ class MainPage extends StatelessWidget {
             color: Colors.red,
             height: MediaQuery.of(context).size.height / 2,
             width: double.infinity,
+            decoration: BoxDecoration(
+              boxShadow: [
+                BoxShadow(
+                  spreadRadius: 2,
+                  blurRadius: 5,
+                  offset: Offset(0, 5),
+                  color: Colors.black26,
+                ),
+              ],
+            ),
             child: Center(
               child: MaterialButton(
                 color: Colors.white,
