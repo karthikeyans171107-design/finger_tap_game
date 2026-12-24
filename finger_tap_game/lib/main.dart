@@ -11,16 +11,16 @@ class MainPage extends StatelessWidget {
       body: Column(
         children: [
           Container(
-            color: Colors.blue,
             height: MediaQuery.of(context).size.height / 2,
             width: double.infinity,
             decoration: BoxDecoration(
+              color: Colors.blue, 
               boxShadow: [
                 BoxShadow(
                   spreadRadius: 2,
                   blurRadius: 5,
                   offset: Offset(0, 5),
-                  color: Colors.black26,
+                  color: Colors.black,
                 ),
               ],
             ),
@@ -42,16 +42,16 @@ class MainPage extends StatelessWidget {
           ),
 
           Container(
-            color: Colors.red,
             height: MediaQuery.of(context).size.height / 2,
             width: double.infinity,
             decoration: BoxDecoration(
+              color: Colors.red,
               boxShadow: [
                 BoxShadow(
                   spreadRadius: 2,
                   blurRadius: 5,
                   offset: Offset(0, 5),
-                  color: Colors.black26,
+                  color: Colors.black,
                 ),
               ],
             ),
